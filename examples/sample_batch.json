@@ -1,0 +1,29 @@
+[
+  {
+    "category": "Laptop",
+    "model": "ThinkPad T14 Gen 5",
+    "serial_number": "PF9X001A",
+    "vendor": "Lenovo"
+  },
+  {
+    "category": "Monitor",
+    "model": "Dell UltraSharp U2723QE",
+    "serial_number": "CN0X123456"
+  },
+  {
+    "category": "Mobile",
+    "model": "Galaxy S24 256GB",
+    "serial_number": "R5CX000TEST",
+    "imei": "350000000000001"
+  },
+  {
+    "category": "YubiKey",
+    "model": "YubiKey 5C NFC",
+    "serial_number": "1234567"
+  },
+  {
+    "category": "Charger",
+    "model": "65W USB-C Power Adapter",
+    "sequential": 1
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "defaults": {
+    "status": "Ready",
+    "location": "",
+    "ownership_type": "Company Owned"
+  },
+  "device_prefix": "CORP-",
+  "categories": {
+    "laptop": { "section": "devices", "prefix": "CORP-", "type": "Laptop" },
+    "notebook": { "section": "devices", "prefix": "CORP-", "type": "Laptop" },
+    "desktop": { "section": "devices", "prefix": "CORP-", "type": "Desktop" },
+    "tablet": { "section": "devices", "prefix": "CORP-", "type": "Tablet" },
+    "mobile": { "section": "devices", "prefix": "CORP-", "type": "Mobile" },
+    "smartphone": { "section": "devices", "prefix": "CORP-", "type": "Mobile" },
+    "monitor": { "section": "accessories", "prefix": "MNT-", "type": "Monitor" },
+    "dock": { "section": "accessories", "prefix": "DCK-", "type": "Cable & Adapter" },
+    "dock station": { "section": "accessories", "prefix": "DCK-", "type": "Cable & Adapter" },
+    "hub": { "section": "accessories", "prefix": "HUB-", "type": "Cable & Adapter" },
+    "usb-c adapter": { "section": "accessories", "prefix": "HUB-", "type": "Cable & Adapter" },
+    "cable & adapter": { "section": "accessories", "prefix": "HUB-", "type": "Cable & Adapter" },
+    "charger": { "section": "accessories", "prefix": "CHG-", "type": "Cable & Adapter" },
+    "headset": { "section": "accessories", "prefix": "HST-", "type": "Headphone" },
+    "headphone": { "section": "accessories", "prefix": "HST-", "type": "Headphone" },
+    "yubikey": { "section": "accessories", "prefix": "YBK", "type": "Yubikey" },
+    "keyboard": { "section": "accessories", "prefix": "KBD-", "type": "Keyboard" },
+    "mouse": { "section": "accessories", "prefix": "MSE-", "type": "Mouse" },
+    "webcam": { "section": "accessories", "prefix": "WBC-", "type": "Webcam" },
+    "other": { "section": "accessories", "prefix": "AST-", "type": "Other" }
+  },
+  "field_ids": {
+    "devices": {},
+    "accessories": {}
+  }
+}

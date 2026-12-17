@@ -1,0 +1,32 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets & local configuration
+.env
+config.json
+
+# Local batches, snapshots & exports
+lote.json
+batch.json
+*snapshot*.json
+output/
+saidas/
+*.xlsx
+*.csv
+
+# Browser profiles (if any local scripts are added)
+*profile*/
+*perfil*/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
